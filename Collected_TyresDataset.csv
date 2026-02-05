@@ -1,0 +1,100 @@
+Tyre Brand,Serial No.,Type,Load Index,Size,Width,Ratio,Diameter,Selling Price,Original Price,Speed Rating,CarTyre_Type,KM/h,Rating
+Apollo,Ainac 4G,Tubeless,88,185/70 R 16,185,70,16,"5,359","5,359",H,commercial,130 - 210,5
+Apollo,Amazer 4G Life,Tubeless,85,165/80 R 14,165,80,14,"3,490","4,319",T,commercial,118 - 190,4
+Apollo,Amazer 4G Life,Tubeless,88,185/70 R 15,185,70,15,"5,429","5,429",T,commercial,118 - 190,4
+Apollo,Amazer 4G Life,Tubeless,85,165/80 R 14,165,80,14,"3,490","4,319",S,commercial,112 - 180,4
+Apollo,Amazer 4G Life,Tubeless,74,145/80 R 12,145,80,12,"2,857","2,857",T,commercial,118 - 190,4
+GoodYear,Assurance Duraplus 2,Tubeless,85,165/80 R 14,165,80,14,"3,025","3,025",H,commercial,130 - 210,4
+GoodYear,Assurance Duraplus 2,Tubeless,85,165/80 R 14,165,80,14,"3,025","3,025",T,commercial,118 - 190,4
+GoodYear,Assurance Triplemax,Tubeless,88,185/65 R 15,185,65,15,"4,724","4,724",H,commercial,130 - 210,4
+GoodYear,Assurance Triplemax,Tubeless,88,185/70 R 14,185,70,14,"4,618","4,618",T,commercial,118 - 190,5
+BridgeStone,B-Series B290,Tubeless,85,165/80 R 14,165,80,14,"4,250","4,250",T,commercial,118 - 190,5
+BridgeStone,B-Series B290,Tubeless,85,165/80 R 14,165,80,14,"4,250","4,250",W,commercial,168 - 270,2
+BridgeStone,B-Series B290,Tubeless,85,165/80 R 14,165,80,14,"4,250","4,250",H,commercial,130 - 210,5
+BridgeStone,B-Series B290,Tubeless,88,185/65 R 15,185,65,15,"6,050","6,050",H,commercial,130 - 210,4
+BridgeStone,B-Series B290,Tubeless,74,145/80 R 12,145,80,12,"3,000","3,000",M,commercial,81 - 130,5
+Continental,Comfort Contact CC5,Tubeless,85,165/80 R 14,165,80,14,"4,086","4,086",T,commercial,118 - 190,4
+GoodYear,Duraplus,Tubeless,85,165/80 R 14,165,80,14,"3,423","3,423",T,commercial,118 - 190,4
+GoodYear,Duraplus,Tubeless,88,185/65 R 15,185,65,15,"4,853","4,853",T,commercial,118 - 190,3
+Yokohama,Earth-1 E400,Tubeless,85,165/80 R 14,165,80,14,"3,748","3,748",H,commercial,130 - 210,4
+BridgeStone,Ecopia EP150,Tubeless,85,165/80 R 14,165,80,14,"4,150","4,150",H,commercial,130 - 210,5
+BridgeStone,Ecopia EP150,Tubeless,85,165/80 R 14,165,80,14,"4,150","4,150",T,commercial,118 - 190,5
+BridgeStone,Ecopia EP150,Tubeless,85,165/80 R 14,165,80,14,"4,150","4,150",T,commercial,118 - 190,4
+BridgeStone,Ecopia EP150,Tubeless,88,185/65 R 15,185,65,15,"6,450","6,450",H,commercial,130 - 210,4
+JKTyre,Elanzo Touring,Tubeless,85,165/80 R 14,165,80,14,"3,255","3,255",T,commercial,118 - 190,4
+Michelin,Energy XM2,Tubeless,88,185/65 R 15,185,65,15,"6,540","6,540",H,commercial,130 - 210,5
+CEAT,FuelSmart,Tubeless,85,165/80 R 14,165,80,14,"3,617","3,617",T,commercial,118 - 190,5
+CEAT,FuelSmart,Tubeless,88,185/70 R 20,185,70,20,"4,366","4,366",W,commercial,168 - 270,2
+CEAT,FuelSmart,Tubeless,88,185/65 R 15,185,65,15,"5,202","5,202",H,commercial,130 - 210,3
+CEAT,FuelSmart,Tubeless,88,185/70 R 14,185,70,14,"4,366","4,366",T,commercial,118 - 190,5
+CEAT,FuelSmart,Tubeless,85,165/80 R 14,165,80,14,"3,617","3,617",T,commercial,118 - 190,5
+CEAT,FuelSmart,Tubeless,74,145/80 R 12,145,80,12,"2,583","2,583",M,commercial,81 - 130,3
+CEAT,Milage X3,Tubeless,85,165/80 R 14,165,80,14,"3,406","3,406",T,commercial,118 - 190,3
+CEAT,Milage X3,Tube,85,165/80 R 14,165,80,14,"3,637","3,637",T,commercial,118 - 190,5
+CEAT,Milage X3,Tubeless,88,185/70 R 14,185,70,14,"4,123","4,123",T,commercial,118 - 190,5
+CEAT,Milage X3,Tubeless,85,165/80 R 14,165,80,14,"3,406","3,406",T,commercial,118 - 190,3
+CEAT,Milage X3,Tube,85,165/80 R 14,165,80,14,"3,637","3,637",T,commercial,118 - 190,3
+CEAT,Milage X3,Tubeless,74,145/80 R 12,145,80,12,"2,477","2,477",M,commercial,81 - 130,5
+CEAT,SecuraDrive,Tubeless,88,185/65 R 15,185,65,15,"4,377","4,377",T,commercial,118 - 190,5
+BridgeStone,S-Series S248,Tubeless,85,165/80 R 14,165,80,14,"4,300","4,300",T,commercial,118 - 190,3
+BridgeStone,S-Series S248,Tubeless,85,165/80 R 14,165,80,14,"4,300","4,300",H,commercial,130 - 210,3
+BridgeStone,S-Series S248,Tubeless,85,165/80 R 14,165,80,14,"4,300","4,300",H,commercial,130 - 210,5
+BridgeStone,S-Series S248,Tubeless,74,145/80 R 12,145,80,12,"3,150","3,150",M,commercial,81 - 130,5
+JKTyre,Taximaxx,Tubeless,85,165/80 R 14,165,80,14,"3,255","3,255",S,commercial,112 - 180,3
+JKTyre,Taximaxx,Tubeless,88,185/70 R 14,185,70,14,"4,286","4,286",T,commercial,118 - 190,3
+JKTyre,Tornado,Tubeless,85,165/80 R 14,165,80,14,"3,103","3,103",T,commercial,118 - 190,5
+BridgeStone,Turanza ER60,Tubeless,74,145/80 R 12,145,80,12,"3,250","3,250",M,commercial,81 - 130,5
+BridgeStone,Turanza T005,Tubeless,85,165/80 R 14,165,80,14,"4,272","4,272",H,commercial,130 - 210,4
+BridgeStone,Turanza T005,Tubeless,85,165/80 R 14,165,80,14,"4,272","4,272",T,commercial,118 - 190,4
+BridgeStone,Turanza T005,Tubeless,85,165/80 R 14,165,80,14,"4,272","4,272",T,commercial,118 - 190,4
+BridgeStone,Turanza T005,Tubeless,88,185/70 R 14,185,70,14,"5,196","5,196",T,commercial,118 - 190,3
+BridgeStone,Turanza T005,Tubeless,88,185/65 R 15,185,65,15,"6,111","6,111",H,commercial,130 - 210,5
+UltraMile,UM 551,Tubeless,85,165/80 R 14,165,80,14,"4,045","4,045",H,commercial,130 - 210,5
+UltraMile,UM 551,Tubeless,85,165/80 R 14,165,80,14,"4,045","4,045",H,commercial,130 - 210,4
+MRF,ZLX,Tubeless,85,165/80 R 14,165,80,14,"4,038","4,038",H,commercial,130 - 210,4
+MRF,ZTX,Tubeless,85,165/80 R 14,165,80,14,"3,995","3,995",H,commercial,130 - 210,5
+MRF,ZTX,Tubeless,85,165/80 R 14,165,80,14,"3,995","3,995",H,commercial,130 - 210,5
+MRF,ZV2K,Tubeless,85,165/80 R 14,165,80,14,"4,014","4,014",H,commercial,130 - 210,5
+MRF,ZV2K,Tubeless,85,165/80 R 14,165,80,14,"4,014","4,014",H,commercial,130 - 210,5
+MRF,ZVTV,Tubeless,88,185/65 R 15,185,65,15,"4,599","4,813",T,commercial,118 - 190,5
+Toyo,Toyo 330,Tubeless,88,185/70 R 14,185,70,14,"4,045","3,995",T,commercial,118 - 190,3
+Toyo,Toyo 350,Tubeless,88,175/80 R 14,175,80,14,"4,045","4,014",T,commercial,118 - 190,3
+Toyo,Toyo H08,Tubeless,102,215/65 R 15,215,65,15,"4,038","4,014",T,commercial,118 - 190,4
+Toyo,Toyo H09 (TYH09),Tubeless,110,205/75 R 16,205,75,16,"3,995","4,813",R,commercial,106 - 170,3
+Toyo,Open Country A/T (OPAT),Tubeless,111,255/70 R 16,255,70,16,"3,995","3,995",T,offroad,118 - 190,4
+Toyo,Open Country H/T (OPHT),Tubeless,101,255/55 R 17,255,55,17,"4,014","4,014",H,offroad,130 - 210,4
+Toyo,Open Country I/T (OPIT),Tubeless,60,235/60 R 16,235,60,16,"4,366","4,014",T,offroad,118 - 190,3
+Toyo,Open Country W/T (OPWT),Tubeless,96,215/60 R 17,215,60,17,"5,202","4,813",V,offroad,149 - 240,2
+Toyo,Proxes R888 ,Tubeless,94,255/40 R 17,255,40,17,"4,366","3,250",W,commercial,168 - 270,2
+Toyo,Proxes ST,Tubeless,114,295/45 R 20,295,45,20,"4,366","4,272",V,offroad,149 - 240,2
+Toyo,Proxes T1 Sport SUV,Tubeless,110,295/40 R 20,295,40,20,"5,202","4,272",Y,offroad,186 - 300,2
+Toyo,Proxes ST II,Tubeless,108,265/45 R 20,265,45,20,"3,995","3,995",V,offroad,149 - 240,2
+Toyo,Tranpath S1 (TAS1),Tubeless,100,235/60 R 16,235,60,16,"4,038","4,014",Q,offroad,99 - 160,5
+Toyo,Open Country A20,Tubeless,95,215/55 R 18,215,55,18,"4,045","4,014",H,offroad,130 - 210,5
+Toyo,Proxes R36,Tube,98,215/65 R 16,215,65,16,"4,045","4,045",H,offroad,130 - 210,4
+Toyo,Open Country M/T,Tubeless,118,265/70 R 17,265,70,17,"4,038","3,995",Q,offroad,99 - 160,4
+Toyo,Open Country A19A,Tubeless,98,215/65 R16,215,65,16,"4,366","4,014",H,offroad,130 - 210,4
+Toyo,Open Country U/T (OPUT),Tubeless,115,225/75 R 16,225,75,16,"4,038","4,014",S,offroad,112 - 180,4
+Toyo,Proxes ST III,Tubeless,102,245/50 R 20,245,50,20,"5,202","4,813",Q,offroad,99 - 160,4
+Toyo,Proxes CF2 SUV,Tubeless,99,235/55 R 17,235,55,17,"5,202","4,813",Q,offroad,99 - 160,4
+Toyo,Snowprox S954 SUV,Tubeless,105,265/40 R 21,265,40,21,"3,995","3,995",Q,offroad,99 - 160,4
+Toyo,Tranpath A14,Tubeless,98,215/70 R 15,215,70,15,"3,995","3,250",H,offroad,130 - 210,4
+Michelin,ALPIN 6,Tubeless,91,195/55 R 16,195,55,16,"4,014","4,813",T,offroad,118 - 190,4
+Michelin,PRIMACY 4,Tubeless,98,225/50 R 17,225,50,17,"4,366","3,995",W,commercial,168 - 270,2
+Michelin,PILOT SPORT A/S 4,Tubeless,106,255/45 R 21,255,45,21,"5,202","4,014",Q,offroad,99 - 160,4
+Michelin,PILOT ALPIN 5,Tubeless,98,245/40 R 19,245,40,19,"5,202","4,014",Q,offroad,99 - 160,4
+Michelin,LATITUDE SPORT 3,Tubeless,108,285/40 R20,285,40,20,"3,995","3,250",Q,offroad,99 - 160,4
+Michelin,PILOT ALPIN 5 SUV,Tubeless,109,255/50 R 21,255,50,21,"4,014","4,813",H,offroad,99 - 160,4
+Michelin,PRIMACY ALL SEASON,Tubeless,111,285/40 R 23,285,40,23,"4,366","3,995",Q,offroad,99 - 160,4
+Michelin,CROSSCLIMATE SUV,Tubeless,107,235/60 R 18,235,60,18,"5,202","4,014",Q,offroad,99 - 160,4
+Michelin,CROSSCLIMATE +,Tubeless,98,225/50 R 17,225,50,17,"5,202","4,014",Q,offroad,99 - 160,4
+Michelin,LATITUDE ALPIN LA2,Tubeless,101,235/55 R 19,235,55,19,"4,086","4,086",H,offroad,99 - 160,5
+MRF,ZTX,Tubeless,85,165/80 R 14,165,80,14,"3,995","3,995",S,commercial,112 - 180,4
+MRF,ZV2K,Tubeless,85,165/80 R 14,165,80,14,"4,014","4,014",S,commercial,112 - 180,4
+MRF,ZLX,Tubeless,85,165/80 R 14,165,80,14,"4,038","4,038",S,commercial,112 - 180,4
+MRF,ZTX,Tubeless,85,165/80 R 14,165,80,14,"3,995","3,995",H,commercial,130 - 210,4
+MRF,ZV2K,Tubeless,85,165/80 R 14,165,80,14,"4,014","4,014",T,commercial,118 - 190,5
+MRF,ZLX,Tubeless,85,165/80 R 14,165,80,14,"4,038","4,038",S,commercial,112 - 180,4
+MRF,ZTX,Tubeless,85,165/80 R 14,165,80,14,"3,995","3,995",H,commercial,130 - 210,4
+MRF,ZV2K,Tubeless,85,165/80 R 14,165,80,14,"4,014","4,014",S,commercial,112 - 180,4
+MRF,ZLX,Tubeless,85,165/80 R 14,165,80,14,"4,038","4,038",S,commercial,112 - 180,4
